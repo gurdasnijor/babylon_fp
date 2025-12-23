@@ -1,5 +1,8 @@
 # Babylon.js local docs
 
+[![Run in Smithery](https://smithery.ai/badge/skills/gigi-f)](https://smithery.ai/skills?ns=gigi-f&utm_source=github&utm_medium=badge)
+
+
 This project stores a curated subset of Babylon.js documentation for quick offline reference.
 
 Local docs
